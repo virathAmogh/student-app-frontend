@@ -1,0 +1,20 @@
+node_modules/
+dist/
+build/
+coverage/
+*.log
+
+# Environment and local-only configuration
+.env*
+!.env.example
+!.env.*.example
+*.local
+
+# Credentials and private keys
+credentials.*
+secrets.*
+*service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
